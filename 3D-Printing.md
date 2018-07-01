@@ -1,6 +1,6 @@
 ## Video / 影片
 
-YouTube: 
+YouTube: https://youtu.be/v0sEliG9r8E
 
 ## Errata / 訂正
 
