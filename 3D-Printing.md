@@ -4,7 +4,7 @@ YouTube: https://youtu.be/v0sEliG9r8E
 
 ## Errata / 訂正
 
-NIL
+風車旋轉型電動攪珠機(即第三代攪珠機)的配圖錯了…配圖是第二代的。
 
 ## License and Credits / 授權和表彰
 
