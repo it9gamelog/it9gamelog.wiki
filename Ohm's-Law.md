@@ -8,9 +8,7 @@ N/A
 
 ## License and Credits / 授權和表彰
 
-N/A
-
-## Background Music
+### Background Music
 
 Santorini 2 by Vibe Mountain
 
