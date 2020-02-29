@@ -1,6 +1,7 @@
 ## Video / 影片
 
 Article: TBD
+
 YouTube: https://youtu.be/m_aTxlKHzHE
 
 ## Errata / 訂正
