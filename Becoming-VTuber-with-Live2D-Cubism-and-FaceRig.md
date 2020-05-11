@@ -1,6 +1,6 @@
 ## Video / 影片
 
-YouTube: https://youtu.be/dlgWaVLdUMc
+YouTube: TBR
 
 ## FaceRig and Live2D Integration Documentation / FaceRig和Live2D整合的相關文檔
 
