@@ -2,6 +2,10 @@
 
 YouTube: TBD
 
+## Software and Hardware Design / 軟硬體設計
+
+https://github.com/it9gamelog/popncontroller
+
 ## Errata / 訂正
 
 N/A
