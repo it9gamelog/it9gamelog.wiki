@@ -1,6 +1,6 @@
 ## Video / 影片
 
-YouTube: TBD
+YouTube: https://youtu.be/ZSWDKFK3JKw
 
 ## Software and Hardware Design / 軟硬體設計
 
