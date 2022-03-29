@@ -51,7 +51,15 @@ https://gistcdn.githack.com/sam0737/a0ee8ca253fc5c84b2aa2ac018f7b8ad/raw/94af10e
 ![image](https://user-images.githubusercontent.com/40131161/160627743-76145d23-ebac-4ef0-a82d-530212e40c28.png)
 
 ```
-https://rawcdn.githack.com/it9gamelog/it9gamelog/93b623c25322d0f24ad438592ea3580eb741bd59/obs-clock/clock.html?format=YYYY-MM-DDTkk:mm:ss%2B08:00&style=font-size:%2030px;%20font-family:%20Courier%20New;%20font-weight:%20bold;%20color:%20lightgray;%20display:%20inline-block;%20border-radius:%205px;%20padding:%202px%205px;%20background-color:%20rgba(0,%200,%200,%200.5)
+https://rawcdn.githack.com/it9gamelog/it9gamelog/93b623c25322d0f24ad438592ea3580eb741bd59/obs-clock/clock.html?format=YYYY-MM-DDTkk:mm:ss%2B08:00&style=font-size: 30px; font-family: Courier New; font-weight: bold; color: lightgray; display: inline-block; border-radius: 5px; padding: 2px 5px; background-color: rgba(0, 0, 0, 0.5);
+```
+
+## 小時 Hour Only
+
+![image](https://user-images.githubusercontent.com/40131161/160631719-959a6fa9-d2d9-4081-b9f7-ef4a01398abd.png)
+
+```
+https://rawcdn.githack.com/it9gamelog/it9gamelog/93b623c25322d0f24ad438592ea3580eb741bd59/obs-clock/clock.html?format=kk:mm:ss&style=font-size: 30px; font-family: Courier New; font-weight: bold; color: lightgray; display: inline-block; border-radius: 5px; padding: 2px 5px; background-color: rgba(0, 0, 0, 0.5)
 ```
 
 # 参數 Parameters
