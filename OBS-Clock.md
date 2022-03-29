@@ -19,7 +19,7 @@ A script for OBS Studio (https://obsproject.com/) to embed a current date and ti
 ![image](https://user-images.githubusercontent.com/40131161/160628084-0de6f9a0-7873-4885-ac58-7686c7f7e77a.png)
 
 ```
-https://cdn.rawgit.com/sam0737/a0ee8ca253fc5c84b2aa2ac018f7b8ad/raw/108196e17c2c9d79ff60ed3bf788973ab94da9af/clock.html
+https://rawcdn.githack.com/it9gamelog/it9gamelog/93b623c25322d0f24ad438592ea3580eb741bd59/obs-clock/clock.html
 ```
 
 ## 黑底白字 White text
@@ -27,7 +27,7 @@ https://cdn.rawgit.com/sam0737/a0ee8ca253fc5c84b2aa2ac018f7b8ad/raw/108196e17c2c
 ![image](https://user-images.githubusercontent.com/40131161/160627971-b64548e2-96dd-4ecc-b490-345355f8fcc2.png)
 
 ```
-https://gistcdn.githack.com/sam0737/a0ee8ca253fc5c84b2aa2ac018f7b8ad/raw/94af10ef67d6c7e48295efaa43cdd2847d2fd884/clock.html?style=font: bold 30px monospace; color: white;
+https://rawcdn.githack.com/it9gamelog/it9gamelog/93b623c25322d0f24ad438592ea3580eb741bd59/obs-clock/clock.html?style=font: bold 30px monospace; color: white;
 ```
 
 ## 圓角底色 Rounded rectangle
@@ -35,7 +35,7 @@ https://gistcdn.githack.com/sam0737/a0ee8ca253fc5c84b2aa2ac018f7b8ad/raw/94af10e
 ![image](https://user-images.githubusercontent.com/40131161/160627326-8f6c1402-36e6-474b-8227-5fed7a074474.png)
 
 ```
-https://gistcdn.githack.com/sam0737/a0ee8ca253fc5c84b2aa2ac018f7b8ad/raw/94af10ef67d6c7e48295efaa43cdd2847d2fd884/clock.html?style=font: bold 30px monospace; color: lightgray; display: inline-block; border-radius: 5px; padding: 2px 5px; background-color: rgba(0, 0, 0, 0.5)
+https://rawcdn.githack.com/it9gamelog/it9gamelog/93b623c25322d0f24ad438592ea3580eb741bd59/obs-clock/clock.html?style=font: bold 30px monospace; color: lightgray; display: inline-block; border-radius: 5px; padding: 2px 5px; background-color: rgba(0, 0, 0, 0.5)
 ```
 
 ## 美國日期格式 With US date formatting
@@ -43,7 +43,7 @@ https://gistcdn.githack.com/sam0737/a0ee8ca253fc5c84b2aa2ac018f7b8ad/raw/94af10e
 ![image](https://user-images.githubusercontent.com/40131161/160627828-d21dbb32-fb2b-4c76-865c-5c48341c7bf9.png)
 
 ```
-https://gistcdn.githack.com/sam0737/a0ee8ca253fc5c84b2aa2ac018f7b8ad/raw/94af10ef67d6c7e48295efaa43cdd2847d2fd884/clock.html?style=font: bold 30px monospace; color: lightgray; display: inline-block; border-radius: 5px; padding: 2px 5px; background-color: rgba(0, 0, 0, 0.5)&format=MMM DD YYYY HH:mm:ss
+https://rawcdn.githack.com/it9gamelog/it9gamelog/93b623c25322d0f24ad438592ea3580eb741bd59/obs-clock/clock.html?style=font: bold 30px monospace; color: lightgray; display: inline-block; border-radius: 5px; padding: 2px 5px; background-color: rgba(0, 0, 0, 0.5)&format=MMM DD YYYY HH:mm:ss
 ```
 
 ## ISO-8601 日期格式
