@@ -9,7 +9,9 @@
 * https://keisan.casio.com/exec/system/1224665242
 * https://www.physicsclassroom.com/class/circles/Lesson-4/Mathematics-of-Satellite-Motion
 * https://www.intelliantech.com/products/inmarsat-gx-maritime-terminal/gx60nx/
-* (Viasat vs. HughesNet Review 2022 | Reviews.org)[https://www.reviews.org/internet-service/viasat-vs-hughesnet/]
+* [Viasat vs. HughesNet Review 2022 | Reviews.org](https://www.reviews.org/internet-service/viasat-vs-hughesnet/)
+* [Here is a summary of the recently found Starlink speed tests | Snnackss](https://www.reddit.com/r/Starlink/comments/i8n1s5/here_is_a_summary_of_the_recently_found_starlink/)
+* https://twitter.com/olegkutkov/status/1500121886847557639
 
 ## License and Credits / 授權和表彰
 
@@ -31,6 +33,7 @@
 * [How it works: Viasat Business Satellite Internet](https://www.youtube.com/watch?v=wtQwhx_4fZY)
 * [Satellite Launch Powers HughesNet Gen5 HughesNet](https://www.youtube.com/watch?v=FStwMNjyrIQ)
 * [Pointing a Hughes Net Satellite Dish | Truly Lindahl](https://www.youtube.com/watch?v=rfk8iWfhUHk)
+* [《变形计第八季》之《远山的抉择》 | 湖南卫视](https://www.youtube.com/watch?v=RSxxFjY2lq4)
 
 ### BGM
 
