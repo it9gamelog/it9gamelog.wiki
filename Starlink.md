@@ -34,6 +34,7 @@
 * [Satellite Launch Powers HughesNet Gen5 HughesNet](https://www.youtube.com/watch?v=FStwMNjyrIQ)
 * [Pointing a Hughes Net Satellite Dish | Truly Lindahl](https://www.youtube.com/watch?v=rfk8iWfhUHk)
 * [《变形计第八季》之《远山的抉择》 | 湖南卫视](https://www.youtube.com/watch?v=RSxxFjY2lq4)
+* https://github.com/sebsebmc/starlink-coverage
 
 ### BGM
 
