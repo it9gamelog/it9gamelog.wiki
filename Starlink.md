@@ -8,6 +8,7 @@
 * [BGAN Service Plans | Ground Control Systems](https://www.groundcontrol.com/products/inmarsat/bgan-range/bgan-service-plans/)
 * https://keisan.casio.com/exec/system/1224665242
 * https://www.physicsclassroom.com/class/circles/Lesson-4/Mathematics-of-Satellite-Motion
+* https://spaceflightnow.com/2022/02/20/next-spacex-launch-to-deploy-fewer-starlink-satellites-into-higher-orbit/
 * https://tecnoblog.net/noticias/2021/05/25/anatel-libera-equipamentos-da-starlink-internet-via-satelite-de-elon-musk/
 * https://twitter.com/PPathole/status/1353364142783033345
 * LEO Broadband Providers
