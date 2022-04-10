@@ -1,3 +1,12 @@
+## Video / 影片
+
+EP1: TBD
+EP2: TBD
+
+## Errata / 訂正
+
+N/A
+
 ## References / 參考資料
 
 * Ukraine Situation
