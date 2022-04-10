@@ -5,7 +5,9 @@ EP2: TBD
 
 ## Errata / 訂正
 
-N/A
+* EP1@5:12, EP2@00:04:<br>
+  畫面上誤植了`38500km`，應為`35800km`，但計算結果沒有錯。<br>
+  It should read `35800km` instead of `38500km`, though the calculation is correct.  
 
 ## References / 參考資料
 
