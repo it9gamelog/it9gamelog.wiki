@@ -1,7 +1,7 @@
 ## Video / 影片
 
-EP1: TBD
-EP2: TBD
+* EP1: https://youtu.be/Iun6HH-Okpo
+* EP2: https://youtu.be/23Br-V8yicg
 
 ## Errata / 訂正
 
