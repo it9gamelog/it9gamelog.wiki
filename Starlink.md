@@ -8,6 +8,8 @@ EP2: TBD
 * EP1@5:12, EP2@00:04:<br>
   畫面上誤植了`38500km`，應為`35800km`，但計算結果沒有錯。<br>
   It should read `35800km` instead of `38500km`, though the calculation is correct.  
+* EP1@0:25:<br>
+  口頭將`2022年`講錯成`2002年`
 
 ## References / 參考資料
 
